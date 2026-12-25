@@ -1,5 +1,5 @@
 // Busca a versão nova na rede e usa a cópia salva quando não há internet.
-const CACHE = 'refeicoes-v1';
+const CACHE = 'refeicoes-v2';
 const ARQUIVOS = ['./', 'index.html', 'style.css', 'app.js', 'fonte.woff2', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
