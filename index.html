@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia de refeições</title>
+<meta name="description" content="Mostra a refeição da hora, com receitas e quantidades prontas no prato.">
+<meta name="theme-color" content="#ffc23d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Refeições">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="topo"><p id="quando"></p><button id="instalar" hidden>Instalar app</button></div>
+  <h1 id="titulo"></h1>
+  <p id="resumo"></p>
+</header>
+<nav id="abas" aria-label="Refeições do dia"></nav>
+<main>
+  <div id="filtros" role="group" aria-label="Filtrar receitas"></div>
+  <section id="receitas" aria-live="polite"></section>
+  <section id="cozinha">
+    <h2>Na cozinha</h2>
+    <details><summary>Quando cozinhar</summary><ul>
+      <li>Domingo: prepare frango, carne moída e arroz até quarta.</li>
+      <li>Quarta: prepare de novo até sábado.</li>
+      <li>Deixe sempre 3 marmitas prontas no freezer. Usou uma, reponha na próxima vez que cozinhar.</li>
+      <li>Batata e hambúrguer ficam melhores feitos na hora.</li></ul></details>
+    <details><summary>Descongelar frango e carne</summary><ul>
+      <li>Na geladeira: passe do freezer na noite anterior, cerca de 24 horas antes. Depois de descongelado, cozinhe em até 1 ou 2 dias.</li>
+      <li>Esqueceu? Deixe o pacote bem fechado em água fria por cerca de 1 hora, trocando a água a cada 30 minutos. Cozinhe logo em seguida.</li>
+      <li>No micro-ondas: use a função descongelar e cozinhe na hora.</li>
+      <li>Nunca descongele em cima da pia.</li>
+      <li>Congele em pacotes finos de até 500 g, que descongelam mais rápido.</li></ul></details>
+    <details><summary>Arroz e comida pronta</summary><ul>
+      <li>Guarde o arroz em pote raso na geladeira em até 1 hora. Use em 3 a 4 dias.</li>
+      <li>Para esquentar, ponha uma colher de água e aqueça até sair vapor.</li>
+      <li>Frango e carne prontos duram 3 a 4 dias na geladeira.</li>
+      <li>Arroz e feijão congelam bem em porções.</li></ul></details>
+    <details><summary>Trocas</summary><ul>
+      <li>60 g de arroz por 100 g de feijão.</li>
+      <li>150 g de arroz por 250 g de batata.</li>
+      <li>150 g de frango por 120 g de carne moída magra.</li>
+      <li>2 ovos por 80 g de ricota.</li></ul></details>
+  </section>
+  <p class="nota">Pesos do alimento pronto, no prato. Calorias aproximadas.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

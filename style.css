@@ -1,0 +1,41 @@
+@font-face{font-family:Familjen;src:url(fonte.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light dark;--fundo:light-dark(#fff,#17130f);--tinta:light-dark(#241a12,#f7efe6);--suave:light-dark(#6b5d50,#b9aa9b);--linha:light-dark(#e6ddd3,#3a3129);--campo:#ffc23d;--sobre:#241a12}
+body[data-r=almoco]{--campo:#e8472b;--sobre:#fff}
+body[data-r=lanche]{--campo:#8fd0c4;--sobre:#0f2b27}
+body[data-r=janta]{--campo:#3b2350;--sobre:#fff}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.5 Familjen,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+header,nav,main{padding-left:max(5vw,16px,env(safe-area-inset-left));padding-right:max(5vw,16px,env(safe-area-inset-right))}
+header{background:var(--campo);color:var(--sobre);padding-top:calc(env(safe-area-inset-top) + 20px);padding-bottom:24px}
+header p{margin:0}
+.topo{display:flex;justify-content:space-between;align-items:center;min-height:44px;gap:12px}
+h1{font-size:clamp(40px,11vw,64px);line-height:1;letter-spacing:-.03em;margin:10px 0 10px}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+#instalar{background:none;border:2px solid;border-radius:22px;padding:0 16px;font-weight:600}
+nav{position:sticky;top:0;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--campo);color:var(--sobre);padding-top:env(safe-area-inset-top)}
+nav button{background:none;border:0;border-bottom:5px solid transparent;padding:8px 0;line-height:1.2;font-size:16px}
+nav small{display:block;font-size:13px}
+nav [aria-pressed=true]{border-color:currentColor;font-weight:700}
+main{padding-top:20px;padding-bottom:calc(env(safe-area-inset-bottom) + 32px);max-width:1360px;margin:auto}
+#filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+#filtros button{background:none;border:1.5px solid var(--linha);border-radius:22px;padding:0 16px;font-size:16px}
+#filtros [aria-pressed=true]{background:var(--tinta);color:var(--fundo);border-color:var(--tinta)}
+#receitas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;align-items:start}
+#receitas.unica{grid-template-columns:minmax(0,560px)}
+article{border:1.5px solid var(--linha);border-radius:20px;overflow:hidden}
+article>svg{display:block;width:100%;height:170px;background:color-mix(in srgb,var(--campo) 24%,var(--fundo))}
+.txt{padding:16px 18px 6px}
+h2{font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.dados{color:var(--suave);margin:4px 0 12px;font-size:16px}
+.ing{list-style:none;padding:0;margin:0}
+.ing li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-top:1px solid var(--linha)}
+.ing b{text-align:right;flex:none}
+details{border-top:1px solid var(--linha)}
+summary{min-height:48px;padding:11px 0;font-weight:600;cursor:pointer}
+details ol,details ul{margin:0 0 16px;padding-left:22px}
+details li{margin-bottom:6px}
+#cozinha{margin-top:44px;max-width:720px}
+#cozinha h2{font-size:30px;margin-bottom:12px}
+.nota{color:var(--suave);font-size:15px;margin-top:28px}
